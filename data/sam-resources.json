@@ -1,8 +1,8 @@
 {
   "source": {
-    "commit": "1df8469d7130669b8697814a53e99776a4c2057c",
-    "url": "https://raw.githubusercontent.com/aws/serverless-application-model/1df8469d7130669b8697814a53e99776a4c2057c/samtranslator/schema/schema.json",
-    "sha256": "af8f6bfd0e973d656f2036e469892a9cd508217fed836510d6b4ba76e7446268"
+    "commit": "790229def92a0f7a5c7c5e06db601f6a2858755a",
+    "url": "https://raw.githubusercontent.com/aws/serverless-application-model/790229def92a0f7a5c7c5e06db601f6a2858755a/samtranslator/schema/schema.json",
+    "sha256": "0c9c97a4a0ae308511c3b7b53cfd65bea793b1f61efde6d7c08ca4c10ea7ba18"
   },
   "resources": {
     "AWS::Serverless::Api": {
@@ -228,6 +228,10 @@
     "AWS::Serverless::Function": {
       "documentation": "https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/sam-resource-function.html",
       "properties": {
+        "AcceleratorConfig": {
+          "type": "object",
+          "required": false
+        },
         "Architectures": {
           "type": "array",
           "required": false
@@ -382,6 +386,10 @@
         },
         "Runtime": {
           "type": "string",
+          "required": false
+        },
+        "RuntimeConfig": {
+          "type": "object",
           "required": false
         },
         "RuntimeManagementConfig": {
@@ -940,6 +948,10 @@
         },
         "Domain": {
           "type": "object",
+          "required": false
+        },
+        "FailOnWarnings": {
+          "type": "boolean",
           "required": false
         },
         "IpAddressType": {

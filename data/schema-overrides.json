@@ -12,5 +12,8 @@
   "AWS::Serverless::StateMachine": {
     "AutoPublishAlias": "string",
     "DeploymentPreference": "object"
+  },
+  "AWS::Serverless::Function": {
+    "RuntimeConfig": "object"
   }
 }
